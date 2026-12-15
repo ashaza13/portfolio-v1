@@ -1,6 +1,6 @@
 import Nav from './components/Nav.js';
 import Hero from './sections/Hero.js';
-import Process from './sections/Process.js';
+import Journey from './sections/Journey.js';
 import Systems from './sections/Systems.js';
 import Record from './sections/Record.js';
 import Projects from './sections/Projects.js';
@@ -12,7 +12,7 @@ function App() {
   return (
     <>
       <a
-        href="#systems"
+        href="#story"
         className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:bg-paper focus:px-4 focus:py-2 focus:text-sm focus:text-ink"
       >
         Skip to content
@@ -20,7 +20,7 @@ function App() {
       <Nav />
       <main>
         <Hero />
-        <Process />
+        <Journey />
         <Systems />
         <Record />
         <Projects />
