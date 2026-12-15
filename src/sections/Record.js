@@ -7,7 +7,7 @@ const cols = "grid grid-cols-[64px_1fr] gap-x-6 gap-y-1.5 md:grid-cols-[72px_72p
 // Experience as a timetable: from, to, organisation, role, where, note.
 const Record = () => (
     <section id="record" className="container-page pb-28">
-        <SectionHeader index="02" title="Record" note="2022 — now" />
+        <SectionHeader index="03" title="Record" note="2022 — now" />
         <div className={`label hidden border-b border-line pb-3 text-muted md:grid ${cols}`} aria-hidden="true">
             <span>From</span>
             <span>To</span>

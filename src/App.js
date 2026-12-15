@@ -1,5 +1,6 @@
 import Nav from './components/Nav.js';
 import Hero from './sections/Hero.js';
+import Process from './sections/Process.js';
 import Systems from './sections/Systems.js';
 import Record from './sections/Record.js';
 import Projects from './sections/Projects.js';
@@ -19,6 +20,7 @@ function App() {
       <Nav />
       <main>
         <Hero />
+        <Process />
         <Systems />
         <Record />
         <Projects />

@@ -6,7 +6,7 @@ const cols = "grid grid-cols-1 gap-x-6 gap-y-1.5 sm:grid-cols-[3fr_2fr_3fr_3fr]"
 
 const Systems = () => (
     <section id="systems" className="container-page pb-28">
-        <SectionHeader index="01" title="From rows to insight, at Takt" note="4 systems · GCP" />
+        <SectionHeader index="02" title="From rows to insight, at Takt" note="4 systems · GCP" />
         <div className={`label hidden border-b border-line pb-3 text-muted sm:grid ${cols}`} aria-hidden="true">
             <span>System</span>
             <span>Language</span>
