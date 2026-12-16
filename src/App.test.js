@@ -2,8 +2,7 @@ import { render, screen } from '@testing-library/react';
 import App from './App';
 
 beforeAll(() => {
-  // jsdom has no canvas; the story section skips drawing without a 2D context.
-  HTMLCanvasElement.prototype.getContext = () => null;
+  // jsdom has no IntersectionObserver; the nav uses it to track the current section.
   window.IntersectionObserver = class {
     observe() {}
     unobserve() {}
