@@ -19,7 +19,7 @@ const Contact = () => {
 
     return (
         <section id="contact" className="container-page pb-[72px]">
-            <SectionHeader index="05" title="Write to" note="Hiring, collaborating, or saying hi" />
+            <SectionHeader index="06" title="Write to" note="Hiring, collaborating, or saying hi" />
             <div className="pt-4">
                 <a
                     href={`mailto:${EMAIL}`}

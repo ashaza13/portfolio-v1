@@ -4,7 +4,7 @@ import { stack } from "../data";
 
 const Stack = () => (
     <section id="stack" className="container-page pb-28">
-        <SectionHeader index="04" title="Stack" note="Daily drivers first" />
+        <SectionHeader index="05" title="Stack" note="Daily drivers first" />
         <dl>
             {stack.map((row) => (
                 <div

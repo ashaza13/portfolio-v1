@@ -46,7 +46,7 @@ const Projects = () => {
 
     return (
         <section id="work" className="container-page pb-28">
-            <SectionHeader index="03" title="Work" note="Hover a row" />
+            <SectionHeader index="04" title="Work" note="Hover a row" />
             <div className="grid-12 items-start gap-y-8">
                 <ol className="col-span-full border-t border-line md:col-span-7">
                     {projects.map((p, i) => {
